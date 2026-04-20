@@ -78,7 +78,7 @@ LibrarySystem/
 ### Clone and Build
 
 ```bash
-git clone https://github.com/0xbelal/LibrarySystem.git
+git clone https://github.com/0xbelal/Library-System.git
 cd LibrarySystem
 ```
 
