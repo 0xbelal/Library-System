@@ -4,8 +4,7 @@
 ---
 ## Demo Video
 
-> **[Click her to watch demo video](#)**
-
+[![Watch Video](https://img.youtube.com/vi/iygQuq2VtW8/0.jpg)](https://www.youtube.com/watch?v=iygQuq2VtW8)
 ## Architecture — Layered Architecture
 
 >The project strictly follows a **4-Layer Architecture**, ensuring a clean **Separation of Concerns** between the UI, business logic, data access, and data models.
